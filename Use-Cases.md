@@ -7,10 +7,10 @@
 **Precondition:** Participant creates a new account  
 **Postcondition:** Participant is assigned a new unique id  
 **Basic Flow:**  
-    1. Participant creates a new account  
-    2. Participant is assigned an unique id  
+1. Participant creates a new account  
+2. Participant is assigned an unique id  
 ## Habit History:
-### ## US 04.01.01:
+### US 04.01.01:
 **Use Case Name:** View Habit History  
 **Participating Actors:** Participant  
 **Goal:** To allow the participant to view their own habit history, sorted in reverse chronological order  
