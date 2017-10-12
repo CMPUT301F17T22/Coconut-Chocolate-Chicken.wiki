@@ -1,4 +1,4 @@
-_Images can be found in https://github.com/CMPUT301F17T22/HabitTrackerStoryBoard_
+_Mockup/layout images can be found in https://github.com/CMPUT301F17T22/HabitTrackerStoryBoard_
 
 Below are "rough drafts" of the UI for the Habit Tracker app.
 
