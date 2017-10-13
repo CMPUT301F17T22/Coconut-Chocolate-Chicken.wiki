@@ -154,3 +154,151 @@
 4. Participant deletes an existing habit  
 5. Participant gains connectivity
 6. The changes the participant made while offline are synchronized  
+
+Use case - Adding New Habits (contains 01.01.01 and 01.06.01)
+Actor: End user
+Goal: To allow the user to add new habits to their account
+Preconditions:
+  A user is logged in on device (offline or online)
+Postconditions: 
+  Users list of habits is updated with new habit
+Trigger:
+  User selects option to create new habit
+Use case flow:
+1. User presented with display of required fields to describe habit (Title, reason, date to start, type)
+		-Fields should list any restrictions (20 char for title, 30 for reason)
+2. User fills in fields until complete
+3. User selects finished, clicks button to confirm the details
+4. Program checks for breach of field conditions (too long, empty, illegal characters) and displays error message for problems found 
+5. Program checks for identical duplicate habits, if found prompt user to confirm they want duplicate
+6. Program saves habit to that users list of habits and displays a screen showing details of the new habit
+7. Program prompts user if they would like to add optional fields, if yes link to those use cases
+
+Use case - Edit existing habits (contains 01.02.01-1.04.01)
+Actor: End user
+Goal: To allow the participant to make changes to their existing habits
+Preconditions: 
+  User is logged in
+  User has a pre-existing habit
+Postconditions:
+  Selected habit is saved if any changes were confirmed
+If no changes were made, return to home screen
+Trigger:
+  User selects an existing habit to view and update
+Use Case Flow:
+1. User presented with details of selected habit (name, reason, start date/all possible fields, some may be blank)
+2. User selects a habit field
+3. User makes changes to values for that field (add days of week schedule, changes name etc.)  
+4. Once user is making changes, clicks button to finish and prompted to confirm changes
+5. Program displays habit view screen with highlighted sections for changes made
+6. On confirmations program updates the saved habit with any changes made
+
+
+Use Case - Delete Habit (Contains 01.05.01)
+Actor: End user
+Goal: To allow the participant to delete existing habits
+Precondition:
+  User is logged in
+  User has at least one saved habit
+Postcondition:
+  Existing habit for that user is removed 
+Trigger:
+  User selects habit to delete
+Use case flow:
+1. User selects to view details of a habit
+2. From details view, user selects delete habit button
+3. User is prompted to confirm with a warning deletion is permanent
+4. Program erases data related to the selected habit and returns to habit screen
+
+Use case - Daily Task Schedule (Contains 01.07.01)
+Actor: End User
+Goal: To allow the participant to view all habits scheduled on a given day
+Precondition:
+  User is logged in
+Postcondition:
+  User is returned to home screen
+Trigger:
+  User selects the daily calendar option (may be displayed on home screen)
+Use case flow:
+1. User selects calendar option from home screen
+2. User presented with a daily task view, displays all habits with a schedule for current system day
+3. User browses daily tasks view
+4. User selects finished button, program returns to home screen
+
+Use Case - View Habit Statistics (01.08.01)
+Actor: End user
+Goal: To allow the user to view statistics related to their adherence to scheduled habits
+Precondition:
+  User is logged in
+Postcondition:
+  User is returned to home screen
+Trigger:
+  User selects View Habit statistics from home screen
+Use case flow:
+1. User selects view habit stats button
+2. Program displays a list of that user’s habit types
+3. User selects a habit type
+4. User presented with statistical habit status (% of successfully completed habits) and visual representation
+	-May include options for all time stats, last month stats
+	-Visual representation may include happy/sad emojis, green-red scale bar
+5. User browses until finished, clicks return button
+6. User returned to list of user’s habits
+7. Repeat 3-6 until user is satisfied, user selects finished browsing button
+8. Program returns to home screen
+
+Use case - Create habit event (contains 02.01.01-02.03.01 and 02.07.01)
+Actor: End User
+Goal: To allow the user to create event records for habit accomplishments, including images and comments
+Preconditions:
+  User is logged in
+  User has at least one existing habit
+Postcondition:
+  Users habit history is updated with a new entry
+Trigger:
+  User confirms completion of a habit
+Use case flow:
+1. User confirms a daily habit was completed
+2. User Is prompted, asked whether or not they want to add a comment or image
+3. If user chose to edit habit event details present habit event edit view
+	-comment field should limit to 20 characters and display that limit
+	-If user chooses to add an image prompt to choose an image from local image folder or take a photo using          built-in camera
+	-open camera app to take photo or check file size of chosen upload image
+	-if image is too large, present error prompt to user, ask to choose another image or cancel
+5. Once user has finished editing event details, on finish button click bring up prompt to confirm changes
+      
+
+Use case - Edit event details (US 02.05.01)
+Actor: End User
+Goal: To allow the user to make changes to existing habit event records
+Preconditions:
+  User is logged in
+  User has at least one past habit event
+Post Conditions:
+  Changes to user’s event history is saved
+Trigger:
+  User selects a past habit event
+Use case flow:
+1. User selects a past habit event from habit event history
+2. User is presented with a habit event details view
+3. User selects one or more fields and makes changes (add or edit comments, remove/add image)
+   -Changes should have char limit and image size restrictions
+4. User selects finished making changes
+5. Program saves changes and returns to habit event history
+
+Use case - Delete habit event (US 02.06.01)
+Actor: End User
+Goal: To allow the user to make delete existing habit event records
+Preconditions:
+  User is logged in
+  User has at least one past habit event
+Post Conditions:
+  Chosen event history is deleted
+Trigger:
+  User selects a past habit event
+Use case flow:
+1. User selects a past habit event from habit event history
+2. User is presented with a habit event details view
+3. User selects the delete option
+4. User prompted to confirm deletion and warned the change will be permanent
+5. Program removes event record and returns to habit event history
+
