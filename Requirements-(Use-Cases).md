@@ -155,7 +155,8 @@
 5. Participant gains connectivity
 6. The changes the participant made while offline are synchronized  
 
-Use case - Adding New Habits (contains 01.01.01 and 01.06.01)
+## Adding Habits:
+### Use case - Adding New Habits (contains 01.01.01 and 01.06.01)
 Actor: End user
 Goal: To allow the user to add new habits to their account
 Preconditions:
@@ -174,7 +175,7 @@ Use case flow:
 6. Program saves habit to that users list of habits and displays a screen showing details of the new habit
 7. Program prompts user if they would like to add optional fields, if yes link to those use cases
 
-Use case - Edit existing habits (contains 01.02.01-1.04.01)
+### Use case - Edit existing habits (contains 01.02.01-1.04.01)
 Actor: End user
 Goal: To allow the participant to make changes to their existing habits
 Preconditions: 
@@ -194,7 +195,7 @@ Use Case Flow:
 6. On confirmations program updates the saved habit with any changes made
 
 
-Use Case - Delete Habit (Contains 01.05.01)
+### Use Case - Delete Habit (Contains 01.05.01)
 Actor: End user
 Goal: To allow the participant to delete existing habits
 Precondition:
@@ -210,7 +211,7 @@ Use case flow:
 3. User is prompted to confirm with a warning deletion is permanent
 4. Program erases data related to the selected habit and returns to habit screen
 
-Use case - Daily Task Schedule (Contains 01.07.01)
+### Use case - Daily Task Schedule (Contains 01.07.01)
 Actor: End User
 Goal: To allow the participant to view all habits scheduled on a given day
 Precondition:
@@ -225,7 +226,7 @@ Use case flow:
 3. User browses daily tasks view
 4. User selects finished button, program returns to home screen
 
-Use Case - View Habit Statistics (01.08.01)
+### Use Case - View Habit Statistics (01.08.01)
 Actor: End user
 Goal: To allow the user to view statistics related to their adherence to scheduled habits
 Precondition:
@@ -246,7 +247,7 @@ Use case flow:
 7. Repeat 3-6 until user is satisfied, user selects finished browsing button
 8. Program returns to home screen
 
-Use case - Create habit event (contains 02.01.01-02.03.01 and 02.07.01)
+### Use case - Create habit event (contains 02.01.01-02.03.01 and 02.07.01)
 Actor: End User
 Goal: To allow the user to create event records for habit accomplishments, including images and comments
 Preconditions:
@@ -267,7 +268,7 @@ Use case flow:
 5. Once user has finished editing event details, on finish button click bring up prompt to confirm changes
       
 
-Use case - Edit event details (US 02.05.01)
+### Use case - Edit event details (US 02.05.01)
 Actor: End User
 Goal: To allow the user to make changes to existing habit event records
 Preconditions:
@@ -285,7 +286,7 @@ Use case flow:
 4. User selects finished making changes
 5. Program saves changes and returns to habit event history
 
-Use case - Delete habit event (US 02.06.01)
+### Use case - Delete habit event (US 02.06.01)
 Actor: End User
 Goal: To allow the user to make delete existing habit event records
 Preconditions:
